@@ -8,7 +8,7 @@
 
 ### Prerequisites
 
-- [Node](https://nodejs.org/en/download)
+- [Node](https://nodejs.org/en/doload)
 
 ### Installation
 
